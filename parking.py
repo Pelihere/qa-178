@@ -1,8 +1,8 @@
 FREE_HOURS = 2
 RATE = 8
-DAILY_CAP = RATE * 5
+DAILY_CAP = RATE * 5 #40
 MIN_LEN = 9
-MAX_LEN = MIN_LEN + 4
+MAX_LEN = MIN_LEN + 4 #13
 
 def parking_fee(hours):
     if hours <= FREE_HOURS :
@@ -18,3 +18,9 @@ def is_valid_code(code):
     if len(code) > MAX_LEN:
         return False
     return True
+
+
+def member_discount(visits) :
+    if visits >= 6 :
+        return 10
+    else : return 0
